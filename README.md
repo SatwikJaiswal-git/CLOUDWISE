@@ -112,9 +112,9 @@ Fetches or deletes a saved scenario by ID.
 Accepts `{ "description": "..." }` and returns structured workload fields for auto-filling the form using **Groq Free API** (with built-in smart fallback if no API key is configured or rate-limited).
 
 ## 7. Important Links
-- **Live Demo:** `https://YOUR_VERCEL_URL.vercel.app`
-- **Health Endpoint:** `https://YOUR_VERCEL_URL.vercel.app/health`
-- **GitHub Repository:** `https://github.com/YOUR_USERNAME/cloudwise`
+- **Live Demo:** https://cloudwise-pi-eight.vercel.app/
+- **Health Endpoint:** https://cloudwise-pi-eight.vercel.app/health
+- **GitHub Repository:** https://github.com/SatwikJaiswal-git/CLOUDWISE
 - **Demo Video (2–3 min):** `https://YOUR_UNLISTED_VIDEO_LINK`
 
 ## 8. Declaration
